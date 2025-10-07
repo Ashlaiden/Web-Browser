@@ -1,0 +1,94 @@
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\bin\Debug\WebBrowserTest8.exe.config
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\bin\Debug\WebBrowserTest8.exe
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\bin\Debug\WebBrowserTest8.pdb
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\bin\Debug\EasyTabs.dll
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\bin\Debug\Microsoft.WindowsAPICodePack.dll
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\bin\Debug\Microsoft.WindowsAPICodePack.Shell.dll
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\bin\Debug\Svg.dll
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\bin\Debug\Win32Interop.Dwmapi.dll
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\bin\Debug\Win32Interop.Gdi32.dll
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\bin\Debug\Win32Interop.Kernel32.dll
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\bin\Debug\Win32Interop.User32.dll
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\bin\Debug\Win32Interop.Uxtheme.dll
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\bin\Debug\EasyTabs.xml
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\bin\Debug\Svg.xml
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\bin\Debug\Win32Interop.Dwmapi.pdb
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\bin\Debug\Win32Interop.Gdi32.pdb
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\bin\Debug\Win32Interop.Gdi32.xml
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\bin\Debug\Win32Interop.Kernel32.pdb
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\bin\Debug\Win32Interop.User32.pdb
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\bin\Debug\Win32Interop.Uxtheme.pdb
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\obj\Debug\WebBrowserTest8.csproj.AssemblyReference.cache
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\obj\Debug\WebBrowserTest8.csproj.SuggestedBindingRedirects.cache
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\obj\Debug\WebBrowserTest8.FormBrowser.resources
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\obj\Debug\WebBrowserTest8.FormMain.resources
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\obj\Debug\WebBrowserTest8.Properties.Resources.resources
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\obj\Debug\WebBrowserTest8.csproj.GenerateResource.cache
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\obj\Debug\WebBrowserTest8.csproj.CoreCompileInputs.cache
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\obj\Debug\WebBrowserTest8.csproj.CopyComplete
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\obj\Debug\WebBrowserTest8.exe
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\obj\Debug\WebBrowserTest8.pdb
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\obj\Debug\WebBrowserTest8.Formsetting.resources
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\obj\Debug\WebBrowserTest8.Formsettinggeneral.resources
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\bin\Debug\ExCSS.dll
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\bin\Debug\Fizzler.dll
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\bin\Debug\System.Buffers.dll
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\bin\Debug\System.Memory.dll
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\bin\Debug\Fizzler.pdb
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\bin\Debug\System.Buffers.xml
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\bin\Debug\System.Memory.xml
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\bin\Debug\Devart.Data.dll
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\bin\Debug\Devart.Data.MySql.dll
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\obj\Debug\WebBrowserTest8.FormHistory.resources
+C:\Users\ARMAN\source\repos\WebBrowserTest8\WebBrowserTest8\obj\Debug\WebBrowserTest8.Formfavorite.resources
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\bin\Debug\WebBrowserTest9.exe.config
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\bin\Debug\WebBrowserTest9.exe
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\bin\Debug\WebBrowserTest9.pdb
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\bin\Debug\Devart.Data.dll
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\bin\Debug\Devart.Data.MySql.dll
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\bin\Debug\EasyTabs.dll
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\bin\Debug\ExCSS.dll
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\bin\Debug\Fizzler.dll
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\bin\Debug\Microsoft.WindowsAPICodePack.dll
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\bin\Debug\Microsoft.WindowsAPICodePack.Shell.dll
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\bin\Debug\Svg.dll
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\bin\Debug\System.Buffers.dll
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\bin\Debug\System.Memory.dll
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\bin\Debug\Win32Interop.Dwmapi.dll
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\bin\Debug\Win32Interop.Gdi32.dll
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\bin\Debug\Win32Interop.Kernel32.dll
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\bin\Debug\Win32Interop.User32.dll
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\bin\Debug\Win32Interop.Uxtheme.dll
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\bin\Debug\EasyTabs.xml
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\bin\Debug\Fizzler.pdb
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\bin\Debug\Svg.xml
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\bin\Debug\System.Buffers.xml
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\bin\Debug\System.Memory.xml
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\bin\Debug\Win32Interop.Dwmapi.pdb
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\bin\Debug\Win32Interop.Gdi32.pdb
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\bin\Debug\Win32Interop.Gdi32.xml
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\bin\Debug\Win32Interop.Kernel32.pdb
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\bin\Debug\Win32Interop.User32.pdb
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\bin\Debug\Win32Interop.Uxtheme.pdb
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\obj\Debug\WebBrowserTest8.csproj.AssemblyReference.cache
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\obj\Debug\WebBrowserTest8.csproj.SuggestedBindingRedirects.cache
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\obj\Debug\WebBrowserTest8.FormBrowser.resources
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\obj\Debug\WebBrowserTest8.Formfavorite.resources
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\obj\Debug\WebBrowserTest8.FormHistory.resources
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\obj\Debug\WebBrowserTest8.FormMain.resources
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\obj\Debug\WebBrowserTest8.Formsetting.resources
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\obj\Debug\WebBrowserTest8.Formsettinggeneral.resources
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\obj\Debug\WebBrowserTest8.Properties.Resources.resources
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\obj\Debug\WebBrowserTest8.csproj.GenerateResource.cache
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\obj\Debug\WebBrowserTest8.csproj.CoreCompileInputs.cache
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\obj\Debug\WebBrowserTest8.csproj.CopyComplete
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\obj\Debug\WebBrowserTest9.exe
+C:\Users\ARMAN\Desktop\C# Project\WebBrowserTest9\WebBrowserTest8\obj\Debug\WebBrowserTest9.pdb

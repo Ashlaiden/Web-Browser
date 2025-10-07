@@ -1,0 +1,5 @@
+[THEME]
+darkmode=True
+
+[SEARCH]
+searchengine=google

@@ -1,0 +1,12 @@
+using System;
+
+namespace ExceptionHandler
+{
+    class program
+    {
+        static void Main(string[] args)
+        {
+
+        }
+    }
+}
